@@ -6,6 +6,7 @@ compatibility_date = "2025-11-15"
 route = "tunnel.aktailak-project.kz/secure*"
 zone_id = "cb03ca595ca92a3d0ef92e4847b4972a"
 
+
 # R2 bucket binding 
 [[r2_buckets]]
 binding = "FLAGS"
